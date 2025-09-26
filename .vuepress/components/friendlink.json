@@ -1,0 +1,30 @@
+{
+  "project": [
+    {
+      "title": "vuepress-reco",
+      "description": "一款简洁的 vuepress 博客 & 文档 主题。",
+      "url": "https://theme-reco.vuejs.press/",
+      "logo": "https://theme-reco.vuejs.press/logo.png"
+    },
+    {
+      "title": "Hitokoto - 一言",
+      "description": "把句子汇聚起来，传递更多的感动。",
+      "url": "https://hitokoto.cn/",
+      "logo": "https://hitokoto.cn/favicon.ico"
+    }
+  ],
+  "friend": [
+    {
+      "title": "Modenc",
+      "description": "喜欢钻研各种新奇的东西。",
+      "url": "https://modenc.top/",
+      "logo": "https://modenc.top/avatar.jpg"
+    },
+    {
+      "title": "NX の 博客",
+      "description": "求知若饥,虚心若愚",
+      "url": "https://nickxu.me/",
+      "logo": "https://nickxu.me/static/icon.png"
+    }
+  ]
+}

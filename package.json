@@ -1,0 +1,22 @@
+{
+  "name": "yxzl-blog",
+  "version": "2.0.0",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vuepress dev .",
+    "start": "vuepress dev .",
+    "build": "vuepress build ."
+  },
+  "dependencies": {
+    "vuepress": "2.0.0-rc.19",
+    "vuepress-theme-reco": "2.0.0-rc.26"
+  },
+  "devDependencies": {
+    "@vuepress/bundler-vite": "2.0.0-rc.19",
+    "@vuepress/plugin-google-analytics": "^2.0.0-rc.112",
+    "@vuepress/plugin-seo": "^2.0.0-rc.112",
+    "@vuepress/plugin-sitemap": "^2.0.0-rc.112",
+    "country-flag-emoji-polyfill": "^0.1.4",
+    "markdown-it-katex": "^2.0.3"
+  }
+}
